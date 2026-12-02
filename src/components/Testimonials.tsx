@@ -1,6 +1,5 @@
 import type { ComponentType } from "react";
 import { BookOpen, GraduationCap, Quote, Users } from "lucide-react";
-import SectionLabel from "./SectionLabel";
 
 // Set to false once these are replaced with real feedback
 const SAMPLE = true;
