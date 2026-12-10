@@ -5,6 +5,7 @@ import Programs from "./components/Programs";
 import Services from "./components/Services";
 import Activities from "./components/Activities";
 import Testimonials from "./components/Testimonials";
+import Gallery from "./components/Gallery";
 import Contact from "./components/Contact";
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Services />
         <Activities />
         <Testimonials />
+        <Gallery />
         <Contact />
       </main>
     </>

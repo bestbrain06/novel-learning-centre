@@ -1,5 +1,5 @@
 import type { ComponentType } from "react";
-import { Drama } from "lucide-react";
+import { Drama, Music } from "lucide-react";
 import { Basketball, Football, Swimming, TableTennis } from "./ActivityIcons";
 import SectionLabel from "./SectionLabel";
 
@@ -34,6 +34,11 @@ const activities: Activity[] = [
     label: "Drama & poetry",
     icon: Drama,
     text: "Stage and spoken word to grow voice, confidence and creativity.",
+  },
+  {
+    label: "Music",
+    icon: Music,
+    text: "Developing musical talent through singing, instrumental performance and creative expression.",
   },
 ];
 
