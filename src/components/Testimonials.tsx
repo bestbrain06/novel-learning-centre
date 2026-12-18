@@ -24,7 +24,7 @@ const testimonials: Testimonial[] = [
     name: "Student name",
     icon: GraduationCap,
     quote:
-      "My tutors explain things until I understand. Homework no longer feels scary, and I feel more confident in class.",
+      "My tutors ask me questions that help me think for myself and overcome difficult math problems. Homework and tests don't feel scary anymore. I'm more confident in class.",
   },
   {
     role: "Adult learner",
